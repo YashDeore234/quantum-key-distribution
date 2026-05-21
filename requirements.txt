@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+qiskit>=1.0.0
+qiskit-aer
+cryptography
